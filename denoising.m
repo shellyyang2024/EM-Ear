@@ -2,7 +2,7 @@
 
 %% Configuration
 usrp_fs = 50000; 
-audio_fs = 22050;
+audio_fs = 16000;
 input_dir = 'F:\ljspeech-0008\ljspeech-demod'; 
 concat_audio_dir = 'E:\LJSpeech-1.1\LJSpeech-1.1\wavs-5-ljspeech';
 sub_audio_dir = 'E:\LJSpeech-1.1\LJSpeech-1.1\wavs';
