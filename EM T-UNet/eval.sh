@@ -2,14 +2,14 @@
 
 config=config/eval.yaml
 dataset_name=LJSpeech
-vocoder_ckpt=../checkpoint-400000steps-22k.pkl
-vocoder_config=../config-22k.yml
+vocoder_ckpt=../checkpoint-400000steps.pkl
+vocoder_config=../config-16k.yml
 list_val=examples/alienware-ljspeech/alienware_ljspeech_test.csv
-audio_path=examples/ljspeech-usrp/audio_wave_22k
+audio_path=examples/ljspeech-usrp/audio_wave
 load_best_model=examples/alienware-ljspeech/net_best.pth
 save_wave_path=examples/alienware-ljspeech/audio
 
-CUDA_VISIBLE_DEVICES=1 python vitunet_vocoder_eval_22k_dnsmos.py \
+CUDA_VISIBLE_DEVICES=1 python vitunet_vocoder_eval_16k_dnsmos.py \
  --config=$config \
  --vocoder_ckpt=$vocoder_ckpt \
  --vocoder_config=$vocoder_config \
